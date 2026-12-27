@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amsyar Nurhakim</title>
+<meta name="description" content="Amsyar Nurhakim, final-year accounting student at Universiti Sains Malaysia. Experience, projects, awards and certificates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#home">Home</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#skills">Skills</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <img class="logos" src="img/usm-logos.png" width="1594" height="200" alt="Universiti Sains Malaysia, APEX, School of Management">
+        <h1>Amsyar Nurhakim <span>Bin Abdul Rashid</span></h1>
+        <p class="lead">Final-year Accounting (Hons) student at Universiti Sains Malaysia, with hands-on experience in global operations accounting, financial reporting and process automation.</p>
+        <table class="ledger" id="achievements">
+          <caption>Achievements</caption>
+          <tbody></tbody>
+        </table>
+        <p class="hero-links"><a class="btn" href="#projects">See projects</a><a class="btn quiet" href="#contact">Contact me</a></p>
+      </div>
+      <img class="portrait" src="img/portrait.webp?v=3" width="596" height="990" alt="Amsyar Nurhakim in a black suit and tie">
+    </div>
+  </section>
+
+  <section class="wrap" id="about">
+    <h2>About me</h2>
+    <div class="about">
+      <div class="prose">
+        <p class="big">Technology is changing accounting. I want to be ready for it: open to learning, willing to adapt and committed to sound judgement.</p>
+        <p>I began my studies at SMK Cheras, Kuala Lumpur, in January 2017 and completed my SPM in the science stream. I then chose accounting at Perak Matriculation College, and joined Universiti Sains Malaysia in 2023 for a Bachelor of Accounting (Hons).</p>
+        <p>As Secretary of the USM Accounting Society, I helped deliver 35 events, including industrial visits and career talks. I was later appointed Vice President of the CPA Australia Student Charter, Leader of the PwC Trust Ambassadors and CEO of the CIMA Student Ambassadors at USM. These roles strengthened how I plan, communicate and lead a team.</p>
+        <p>I enjoy a challenge, meeting new people and learning beyond the classroom. Case competitions have taught me to solve problems as a team, support my ideas with evidence and present with confidence.</p>
+        <p>During my six-month accounting internship at Dell Technologies, I focused on an automation project that reduced processing time for the team. It showed me that accountants need AI and automation skills as well as technical knowledge, and I am committed to building both.</p>
+        <p>Looking ahead, I hope to complete the CIMA Strategic Case Study exam, pursue the ACCA or ICAEW qualification and earn a Master’s degree in Accounting. My goal is to become a Chartered Accountant before the age of 30.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>My objective</dt><dd>To begin my career in audit and assurance, and grow into a finance professional who combines technical accounting with AI and automation.</dd></div>
+        <div><dt>Interested fields</dt><dd><ul><li>Audit and assurance</li><li>Financial reporting</li><li>IT auditing</li></ul></dd></div>
+        <div><dt>Interests</dt><dd><ul><li>Volunteerism</li><li>Badminton and jogging</li><li>Reading</li><li>Conferences and events</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="wrap" id="education">
+    <h2>Education</h2>
+    <div id="edu-list"></div>
+  </section>
+
+  <section class="wrap" id="experience">
+    <h2>Experience</h2>
+    <div class="chips" id="exp-chips" role="group" aria-label="Filter experience by type"></div>
+    <div id="exp-main"></div>
+    <details class="more" id="exp-more">
+      <summary>Earlier roles and event committees</summary>
+      <div id="exp-early"></div>
+    </details>
+    <p class="none" id="exp-none" hidden></p>
+  </section>
+
+  <section class="wrap" id="projects">
+    <h2>Projects</h2>
+    <p class="intro">Open a project to see its objective, my part in it and how it ended.</p>
+    <div class="projects" id="project-list"></div>
+  </section>
+
+  <section class="wrap" id="recognition">
+    <h2>Awards and recognition</h2>
+    <div class="tools">
+      <div class="chips" id="rec-chips" role="group" aria-label="Filter recognition by type"></div>
+      <label class="pick">Year <select id="rec-year"></select></label>
+    </div>
+    <div class="records" id="rec-list"></div>
+  </section>
+
+  <section class="wrap" id="certificates">
+    <h2>Certificates</h2>
+    <p class="intro">Select a certificate to enlarge it. Identity numbers have been removed from the images.</p>
+    <div class="tools">
+      <label class="pick grow">Search <input id="cert-q" type="search" autocomplete="off" placeholder="Title or organisation"></label>
+      <label class="pick">Category <select id="cert-cat"></select></label>
+      <label class="pick">Year <select id="cert-year"></select></label>
+      <label class="pick">Organisation <select id="cert-org"></select></label>
+    </div>
+    <p class="count" id="cert-count" aria-live="polite"></p>
+    <div class="certs" id="cert-list"></div>
+    <button type="button" class="btn quiet all" id="cert-all" hidden></button>
+  </section>
+
+  <section class="wrap" id="skills">
+    <h2>Skills</h2>
+    <div class="skills" id="skill-list"></div>
+  </section>
+
+  <section class="wrap" id="gallery">
+    <h2>Gallery</h2>
+    <div class="tools">
+      <div class="chips" id="gal-chips" role="group" aria-label="Filter albums by category"></div>
+      <label class="pick">Year <select id="gal-year"></select></label>
+    </div>
+    <div id="gal-list"></div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap foot">
+    <div>
+      <h2>Contact</h2>
+      <p>I’m glad to hear about graduate roles, case competitions and student or professional body collaborations.</p>
+    </div>
+    <div class="ways">
+      <div class="way"><span>Email</span><a id="mail"></a><button type="button" class="btn small" id="copy">Copy email</button></div>
+      <div class="way"><span>Phone</span><a id="tel"></a></div>
+      <div class="way"><span>LinkedIn</span><a id="li" target="_blank" rel="noopener"></a></div>
+    </div>
+  </div>
+</footer>
+
+<dialog id="viewer" aria-labelledby="v-title">
+  <div class="v-top">
+    <h3 id="v-title"></h3>
+    <button type="button" class="btn small quiet" id="v-close">Close</button>
+  </div>
+  <div id="v-body"></div>
+  <div class="v-foot" id="v-foot">
+    <button type="button" class="btn small quiet" id="v-prev">Previous</button>
+    <span id="v-pos"></span>
+    <button type="button" class="btn small quiet" id="v-next">Next</button>
+    <button type="button" class="btn small" id="v-save" hidden>Download image</button>
+  </div>
+  <p class="v-msg" id="v-msg" role="status"></p>
+</dialog>
+
+<script src="data.js"></script>
+<script src="sizes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
