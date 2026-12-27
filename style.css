@@ -230,8 +230,25 @@ dialog::backdrop{background:rgb(10 18 38/.72)}
   .cert b{font-size:.98rem}
   .tools .pick{flex:1 1 130px}
   .tools .pick.grow{flex-basis:100%}
-  .ledger td:first-child{width:3.4rem}
-  .strip .shot img{height:96px}
+  .hero-text{padding-block:28px 26px}
+  .logos{margin-bottom:22px}
+  .ledger tr{display:grid;grid-template-columns:3.4rem minmax(0,1fr);padding:10px 0;border-bottom:1px solid var(--rule)}
+  .ledger caption{display:block}
+  .ledger td,.ledger td:last-child{padding:0;border:0}
+  .ledger td:first-child{width:auto}
+  .ledger td:last-child{grid-column:2;text-align:left;white-space:normal}
+  .ledger,.ledger tbody{display:block}
+  .hero-links{margin-top:22px}
+  .hero-links .btn{flex:1}
+  .strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .strip .shot img{width:100%;height:auto;aspect-ratio:1;object-position:50% 35%}
+  .rec{grid-template-columns:auto minmax(0,1fr);gap:4px 16px}
+  .rec>:nth-child(2){grid-column:1/-1;grid-row:2}
+  .rec .res{grid-column:2;grid-row:1;text-align:right}
+  .proj .txt{padding:18px 18px 20px}
+  .chips button{padding:0 13px;font-size:.98rem}
+  .way{gap:0 16px;padding:12px 0}
+  .way span{flex-basis:100%}
   dialog{padding-inline:16px}
   #v-save{margin-left:0}
 }
