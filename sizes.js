@@ -388,6 +388,14 @@ const SIZES = {
   1405,
   994
  ],
+ "cert/icaew-sustainability-2026": [
+  1061,
+  1500
+ ],
+ "cert/icaew-unit1-2026": [
+  1061,
+  1500
+ ],
  "cert/icaew-2024": [
   1500,
   1062

@@ -303,6 +303,8 @@ const RECOGNITION = [
 
 /* cat: Competition | Conference | Training | Leadership | Academic | Community */
 const CERTIFICATES = [
+  { id: "icaew-sustainability-2026", year: 2026, cat: "Training", org: "ICAEW", title: "ICAEW Sustainability Certificate", date: "31 Dec 2026" },
+  { id: "icaew-unit1-2026", year: 2026, cat: "Training", org: "ICAEW", title: "Sustainability Accelerator Programme, Unit 1: Introduction to Sustainability", date: "31 Dec 2026" },
   { id: "acca-game-2026", year: 2026, cat: "Competition", org: "TAR UMT", title: "TAR UMT-ACCA Business Game 2026, Champion", date: "13 Nov 2026" },
   { id: "case4impact-2026", year: 2026, cat: "Competition", org: "The Malaysian SOCIAL Project", title: "SOCIAL Case4Impact 2026", date: "Nov 2026" },
   { id: "usm-closed-2026", year: 2026, cat: "Competition", org: "Universiti Sains Malaysia", title: "USM Closed Badminton 2026, Participant", date: "2026" },
